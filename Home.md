@@ -1,12 +1,13 @@
 Welcome to the CrowdSurfer wiki!
 
 Users
-|  Column Name |   Data Type   |  Data |
-|--------------|:-------------:|------:|
-|              |  left-aligned | $1600 |
-| Post         |    centered   |   $12 |
-| col 3 is     | right-aligned |    $1 |
-
+|  Column Name    | Data Type |                      Data |
+|-----------------|:---------:|--------------------------:|
+| id              |  integer  |     not null, primary key |
+| username        |   string  | not null, indexed, unique |
+| password_digest |   string  |                  not null |
+| session_token   |  string   | not null, indexed, unique |
+| balance         |  integer  |                           |
 
 
 * Projects
