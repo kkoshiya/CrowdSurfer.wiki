@@ -7,9 +7,19 @@ Users
 | username        |   string  | not null, indexed, unique |
 | password_digest |   string  |                  not null |
 | session_token   |  string   | not null, indexed, unique |
-| balance         |  integer  |                           |
+| balance         |  integer  | indexed                          |
 
 
+Content/Post
+|  Column Name | Data Type |                      Data |
+|--------------|:---------:|--------------------------:|
+| id           |  integer  |     not null, primary key |
+| poster_id    |   string  | not null, indexed, unique |
+| title        |  string   | not null, indexed, unique |
+| catagory     |  integer  | not null, indexed         |
+| date         | integer   | not null                  |
+
+MVP:
 * Projects
 * Backing projects & rewards
 * Search
@@ -18,6 +28,5 @@ Users
 * Bonus: Credit card payments
 
 ****
-
 CrowdSurfer is a crowd sourcing platform that allows inventors to fund their projects 
 
