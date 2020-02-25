@@ -19,6 +19,18 @@ Content/Post
 | catagory     |  integer  | not null, indexed         |
 | date         | integer   | not null                  |
 
+Product 
+
+|  Column Name  | Data Type |                      Data |
+|---------------|:---------:|--------------------------:|
+| id            |  integer  | not null, indexed, unique |
+| poster_id     |   string  | not null, indexed, unique |
+| title         |  string   | not null, indexed, unique |
+| catagory      |  integer  | not null, indexed         |
+| date          |  integer  | not null                  |
+| target        |  integer  | not null                  |
+| current_total |  integer  |                           |
+
 MVP:
 * Projects
 * Backing projects & rewards
