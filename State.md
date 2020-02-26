@@ -1,24 +1,29 @@
 ```{
   entities: {
-    Users: {
+    users: {
       1: {
         id: 1,
         username: "KyleKoshiyama",
-        password_digest: abcxyz,
-        
+        password_digest: "abcxyz",
+        session_token: "abcdefg",
+        balance: 100
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
+        username: "Kamakazi",
+        password_digest: "abcxyz",
+        session_token: "abcdefg",
+        balance: 500
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        username: "Ayana",
+        password_digest: "abcxyz",
+        session_token: "abcdefg",
+        balance: 1000
       }
     },
-    users: {
+    post: {
       11: {
         id: 11,
         username: "blue_macaw",
@@ -31,7 +36,7 @@
         imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
       }
     },
-    chirpLikes: {
+    product: {
       10: {
         likerId: 11,
         chirpId: 1,
@@ -51,7 +56,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    chirpForm: ["Post body cannot be blank"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 12 }
 }
