@@ -31,13 +31,6 @@ Product
 | target        |  integer  | not null                  |
 | current_total |  integer  |                           |
 
-MVP:
-* Projects
-* Backing projects & rewards
-* Search
-* Categories / Discover feature
-* Bonus: Likes
-* Bonus: Credit card payments
 
 ****
 CrowdSurfer is a crowd sourcing platform that allows inventors to fund their projects 
