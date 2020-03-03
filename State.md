@@ -33,7 +33,7 @@
         id: 25,
         username: "blue_Billy",
         titles: "peepeepooopooo",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        media: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
       }
     },
     product: {
@@ -44,12 +44,10 @@
         total: 500
       },
       11: {
-        likerId: 25,
-        chirpId: 1,
-      },
-      12: {
-        likerId: 25,
-        chirpId: 3,
+        id: 11
+        author_id: 2,
+        goal: 50000,
+        total: 4600
       },
     }
   },
