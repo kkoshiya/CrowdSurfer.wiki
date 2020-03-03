@@ -2,8 +2,9 @@
 |  Column Name    | Data Type |                      Data |
 |-----------------|:---------:|--------------------------:|
 | id              |  integer  |     not null, primary key |
-| username        |   string  | not null, indexed, unique |
-| password_digest |   string  |                  not null |
+| username        |  string   | not null, indexed, unique |
+| email           |  string   | not null, indexed, unique |
+| password_digest |  string   |                  not null |
 | session_token   |  string   | not null, indexed, unique |
 | balance         |  integer  | indexed                   |
 | backed_projects |  integer  | indexed                   |
