@@ -40,7 +40,8 @@
       10: {
         id: 10
         author_id: 1,
-        : 1,
+        goal: 10000,
+        total: 500
       },
       11: {
         likerId: 25,
