@@ -8,16 +8,16 @@
 | balance         |  integer  | indexed                   |
 | backed_projects |  integer  | indexed                   |
 
-#Content/Post
+# Content/Post
 |  Column Name | Data Type |                      Data |
 |--------------|:---------:|--------------------------:|
 | id           |  integer  |     not null, primary key |
 | poster_id    |   string  | not null, indexed, unique |
 | title        |  string   | not null, indexed, unique |
-| catagory     |  integer  | not null, indexed         |
+| category     |  integer  | not null, indexed         |
 | date         | integer   | not null                  |
 
-#Product 
+# Product 
 
 |  Column Name  | Data Type |                      Data |
 |---------------|:---------:|--------------------------:|
