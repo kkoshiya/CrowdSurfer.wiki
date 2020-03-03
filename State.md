@@ -38,13 +38,17 @@
     },
     product: {
       10: {
-        id: 10
+        id: 10,
+        title: "Sick stuff",
+        body: 'really really smart way to do stuff',
         author_id: 1,
         goal: 10000,
         total: 500
       },
       11: {
-        id: 11
+        id: 11,
+        title: 'killer shoes',
+        body: 'best way to track politics and neets'
         author_id: 2,
         goal: 50000,
         total: 4600
