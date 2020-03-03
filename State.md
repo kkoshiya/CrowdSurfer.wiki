@@ -38,8 +38,9 @@
     },
     product: {
       10: {
-        likerId: 11,
-        chirpId: 1,
+        id: 10
+        author_id: 1,
+        : 1,
       },
       11: {
         likerId: 25,
