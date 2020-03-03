@@ -1,2 +1,2 @@
 ## users
-* Post /api/session
+* Post /api/session -sign up
