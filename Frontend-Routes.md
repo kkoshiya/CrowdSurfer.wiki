@@ -16,6 +16,10 @@
 
   -session_form_container
 
-
+#Project Show
+* /projects/:projectId
+    
+    -project_show_container
+   
 
   
