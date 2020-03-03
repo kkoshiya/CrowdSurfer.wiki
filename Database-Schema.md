@@ -7,8 +7,8 @@ Users
 | username        |   string  | not null, indexed, unique |
 | password_digest |   string  |                  not null |
 | session_token   |  string   | not null, indexed, unique |
-| balance         |  integer  | indexed                          |
-
+| balance         |  integer  | indexed                   |
+| backed_projects |  integer  | indexed                   |
 
 Content/Post
 |  Column Name | Data Type |                      Data |
@@ -29,7 +29,8 @@ Product
 | catagory      |  integer  | not null, indexed         |
 | date          |  integer  | not null                  |
 | target        |  integer  | not null                  |
-| current_total |  integer  |                           |
+| current_total |  integer  | indexed                   |
+| media         |  string   | indexed                   |
 
 
 ****
