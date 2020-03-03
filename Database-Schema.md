@@ -1,6 +1,4 @@
-Welcome to the CrowdSurfer wiki!
-
-Users
+# Users
 |  Column Name    | Data Type |                      Data |
 |-----------------|:---------:|--------------------------:|
 | id              |  integer  |     not null, primary key |
@@ -10,7 +8,7 @@ Users
 | balance         |  integer  | indexed                   |
 | backed_projects |  integer  | indexed                   |
 
-Content/Post
+#Content/Post
 |  Column Name | Data Type |                      Data |
 |--------------|:---------:|--------------------------:|
 | id           |  integer  |     not null, primary key |
@@ -19,7 +17,7 @@ Content/Post
 | catagory     |  integer  | not null, indexed         |
 | date         | integer   | not null                  |
 
-Product 
+#Product 
 
 |  Column Name  | Data Type |                      Data |
 |---------------|:---------:|--------------------------:|
