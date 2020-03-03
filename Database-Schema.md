@@ -20,16 +20,16 @@
 
 # Product 
 
-|  Column Name  | Data Type |                      Data |
-|---------------|:---------:|--------------------------:|
-| id            |  integer  | not null, indexed, unique |
-| poster_id     |   string  | not null, indexed, unique |
-| title         |  string   | not null, indexed, unique |
-| catagory      |  integer  | not null, indexed         |
-| date          |  integer  | not null                  |
-| target        |  integer  | not null                  |
-| current_total |  integer  | indexed                   |
-| media         |  string   | indexed                   |
+|  Column Name  | Data Type |                           Data |
+|---------------|:---------:|-------------------------------:|
+| id            |  integer  |      not null, indexed, unique |
+| user_id       |   string  |      not null, indexed, unique |
+| title         |  string   | not null, indexed, unique      |
+| catagory      |  integer  | not null, indexed              |
+| date          |  integer  | not null                       |
+| target        |  integer  | not null                       |
+| current_total |  integer  | not null                       |
+| category_id   | integer   | not null, indexed, foreign key |
 
 
 ****
