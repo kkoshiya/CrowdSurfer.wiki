@@ -24,6 +24,8 @@
 | current_total |  integer  | not null                       |
 | `category_id `| integer   | not null, indexed, foreign key |
 
+* `Belongs to author via user_id`
+
 # `Project-joins`
 
 |  Column Name  | Data Type |                           Data |
@@ -31,6 +33,9 @@
 | `id`          |  integer  |      not null, indexed, unique |
 | `author_id`   |  integer  |      not null, indexed, unique |
 | `backer_id`   |  integer  |      not null, indexed, unique |
+
+* `projects has many backers`
+* `user has many projects`
 
 
 ****
