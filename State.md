@@ -43,7 +43,8 @@
         body: 'really really smart way to do stuff',
         author_id: 1,
         goal: 10000,
-        total: 500
+        total: 500,
+        media: '123.png'
       },
       11: {
         id: 11,
@@ -51,7 +52,8 @@
         body: 'best way to track politics and neets'
         author_id: 2,
         goal: 50000,
-        total: 4600
+        total: 4600,
+        media: 'abc.jpg'
       },
     }
   },
