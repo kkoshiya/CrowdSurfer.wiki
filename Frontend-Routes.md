@@ -1,25 +1,29 @@
 ### Frontend Routes
 
 # Home
-* /
+* `/`
 
-   -Splat Container
-   -Index Items
+   `-Splat Container`
+      
+        `-Index Items`
 
 # Log In
-* /login
+* `/login`
 
-   -session_form_container
+   `-session_form_container`
 
 # Sign Up
 * /signup
 
-  -session_form_container
+  `-session_form_container`
 
 # Project Show
-* /projects/:projectId
-    
-    -project_show_container
+* `/projects/:projectId`
+ 
+    `-project_show_container`
+ 
+         -reward container
+
    
 # User Show
 * /users/:userId
