@@ -4,16 +4,14 @@
       1: {
         id: 1,
         username: "KyleKoshiyama",
-        password_digest: "abcxyz",
-        session_token: "abcdefg",
-        balance: 100
+        balance: 100,
+        email: 'kylekoshiyama@yahoo.com'
       },
       2: {
         id: 2,
         username: "Kamakazi",
-        password_digest: "abcxyz",
-        session_token: "abcdefg",
-        balance: 500
+        balance: 500,
+        email: 'kylekoshiyama@gmail.com'
       },
       3: {
         id: 3,
@@ -21,19 +19,6 @@
         password_digest: "abcxyz",
         session_token: "abcdefg",
         balance: 1000
-      }
-    },
-    post: {
-      11: {
-        id: 11,
-        username: "KillerChris",
-        title: "frozenEggs",        
-      },
-      25: {
-        id: 25,
-        username: "blue_Billy",
-        titles: "peepeepooopooo",
-        media: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
       }
     },
     product: {
