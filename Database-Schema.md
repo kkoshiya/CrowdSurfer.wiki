@@ -25,11 +25,19 @@
 | id            |  integer  |      not null, indexed, unique |
 | user_id       |   string  |      not null, indexed, unique |
 | title         |  string   | not null, indexed, unique      |
-| catagory      |  integer  | not null, indexed              |
+| category      |  integer  | not null, indexed              |
 | date          |  integer  | not null                       |
 | target        |  integer  | not null                       |
 | current_total |  integer  | not null                       |
 | category_id   | integer   | not null, indexed, foreign key |
+
+# Project-joins
+
+|  Column Name  | Data Type |                           Data |
+|---------------|:---------:|-------------------------------:|
+| id            |  integer  |      not null, indexed, unique |
+| author_id     |  integer  |      not null, indexed, unique |
+| backer_id     |  integer  |      not null, indexed, unique |
 
 
 ****
