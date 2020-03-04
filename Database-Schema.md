@@ -1,4 +1,4 @@
-# Users
+# `Users`
 |  Column Name    | Data Type |                      Data |
 |-----------------|:---------:|--------------------------:|
 | id              |  integer  |     not null, primary key |
