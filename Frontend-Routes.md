@@ -3,19 +3,19 @@
 # Home
 * `/`
 
-   `-Splat Container`
+   -Splat Container
       
-        `-Index Items`
+        -Index Items
 
 # Log In
 * `/login`
 
-   `-session_form_container`
+   -session_form_container
 
 # Sign Up
 * /signup
 
-  `-session_form_container`
+  -session_form_container
 
 # Project Show
 * `/projects/:projectId`
