@@ -21,5 +21,9 @@
     
     -project_show_container
    
+# User Show
+* /users/:userId
+
+    -user_show_container
 
   
