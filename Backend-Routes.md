@@ -1,5 +1,5 @@
 ## HTML
-* StaticPagesController
+* `GET /`  `StaticPagesController#root`
 
 ## `users`
 * `GET /api/users` -gets a a list of users
@@ -15,4 +15,7 @@
 * `Update api/products` - update new post
 * `Get api/products` - get all products
 * `Get api/products/:productId` - get specific post by id
+
+## Backings
+* `Post /api/backings` -create an backing
 
