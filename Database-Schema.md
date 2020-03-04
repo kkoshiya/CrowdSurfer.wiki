@@ -6,7 +6,7 @@
 | `email`         |  string   | not null, unique          |
 | password_digest |  string   |                  not null |
 | `session_token` |  string   | not null, indexed, unique |
-| `balance`       |  integer  | not null                  |
+| `balance`       |  integer  | float                     |
 | backed_projects |  integer  | not null                  |
 
 * `Has many products`
@@ -19,7 +19,7 @@
 | `user_id `    |   string  | not null, indexed, foreign key |
 | `title`       |  string   | not null, indexed, unique      |
 | `category`    |  integer  | not null, indexed              |
-| `date`        |  integer  | not null                       |
+| `date`        |  date     | not null                       |
 | `target`      |  integer  | not null                       |
 | current_total |  integer  | not null                       |
 | `category_id `| integer   | not null, indexed, foreign key |
