@@ -16,7 +16,7 @@
 |  Column Name  | Data Type |                           Data |
 |---------------|:---------:|-------------------------------:|
 | `id           |  integer  |      not null, indexed, unique |
-| `user_id `    |   string  |      not null, indexed, unique |
+| `user_id `    |   string  | not null, indexed, foreign key |
 | `title`       |  string   | not null, indexed, unique      |
 | `category`    |  integer  | not null, indexed              |
 | `date`        |  integer  | not null                       |
@@ -30,9 +30,9 @@
 
 |  Column Name  | Data Type |                           Data |
 |---------------|:---------:|-------------------------------:|
-| `id`          |  integer  |      not null, indexed, unique |
-| `author_id`   |  integer  |      not null, indexed, unique |
-| `backer_id`   |  integer  |      not null, indexed, unique |
+| `id`          |  integer  |not null, indexed, unique       |
+| `author_id`   |  integer  |not null, indexed, foreign key  |
+| `backer_id`   |  integer  | not null, indexed, foreign key |
 
 * `projects has many backers`
 * `user has many projects`
