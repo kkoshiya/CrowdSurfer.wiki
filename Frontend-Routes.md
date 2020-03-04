@@ -3,31 +3,30 @@
 # Home
 * `/`
 
-   -Splat Container
-      
-        -Index Items
+   - `Splat Container`
+      - `ProductIndex`
+        - `IndexItem`
 
 # Log In
 * `/login`
 
-   -session_form_container
+   - `SessionFormContainer`
 
 # Sign Up
 * `/signup`
 
-  -session_form_container
+  - `SessionFormContainer`
 
 # Project Show
 * `/projects/:projectId`
  
-    `-project_show_container`
- 
-         -reward container
+    - `ProjectShowContainer`
+        
+         - `RewardContainer`
 
    
 # User Show
 * `/users/:userId`
 
-    -user_show_container
-
+    - `UserShowContainer`
   
