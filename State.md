@@ -47,7 +47,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Post body cannot be blank"],
+    backing: ["Not enough funds to back"],
   },
   session: { currentUserId: 12 }
 }
