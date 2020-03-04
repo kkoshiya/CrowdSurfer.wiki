@@ -13,7 +13,7 @@
    -session_form_container
 
 # Sign Up
-* /signup
+* `/signup`
 
   -session_form_container
 
@@ -26,7 +26,7 @@
 
    
 # User Show
-* /users/:userId
+* `/users/:userId`
 
     -user_show_container
 
