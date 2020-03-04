@@ -6,20 +6,21 @@
         name: "Kyle Koshiyama",
         balance: 100,
         email: 'kylekoshiyama@yahoo.com',
-        backed_projects: [5,6]
+        backedProjects: [5,6]
       },
       2: {
         id: 2,
         name: "Kamakazi",
         balance: 500,
         email: 'kylekoshiyama@gmail.com',
-        backed_projects: [5,6]
+        backedProjects: [5,6]
       },
       3: {
         id: 3,
         name: "Ayana",
         email: "acb.yoo.com,
-        balance: 1000
+        balance: 1000,
+        backedProjects: [1,2,3]
       }
     },
     product: {
