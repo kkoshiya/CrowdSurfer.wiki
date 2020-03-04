@@ -2,12 +2,14 @@
 |  Column Name    | Data Type |                      Data |
 |-----------------|:---------:|--------------------------:|
 | `id`            |  integer  |     not null, primary key |
-| `username `     |  string   | not null, indexed, unique |
-| `email`         |  string   | not null, indexed, unique |
+| `username `     |  string   | not null, unique          |
+| `email`         |  string   | not null, unique          |
 | password_digest |  string   |                  not null |
 | `session_token` |  string   | not null, indexed, unique |
-| `balance`       |  integer  | indexed                   |
-| backed_projects |  integer  | indexed                   |
+| `balance`       |  integer  | not null                  |
+| backed_projects |  integer  | not null                  |
+
+* `Has many products`
 
 # `Product` 
 
