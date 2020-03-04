@@ -1,5 +1,12 @@
 ### Frontend Routes
 
+* `Root`
+   - `App`
+      - `Nav`
+      - (Main Component)
+      - `footer`
+
+The Following Will Render the Main Component  
 # Home
 * `/`
 
